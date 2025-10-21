@@ -1,0 +1,41 @@
+        body{
+            text-align: center;
+            color: #82a5ca;
+            font-family: "Orbitron", sans-serif;
+            margin:0;
+        }
+        .hero{
+            
+            background-image: url(spacegif.gif);
+            background-size:cover;
+            padding: 10px 0 40px 0;
+            /* font-family: sai; */
+        }
+        /* @font-face {
+            font-family: sai;
+            src: url(FONT.ttf);
+        } */
+  
+        .main
+        {
+            text-align: center;
+        }
+        .t{
+            text-shadow: 0px 0px 30px rgb(188, 188, 46);
+        }
+        .btn
+        {
+            margin:6px 8px;
+            border:none;
+            color: #82a5ca;
+            /* font-family: sai; */
+            font-family: "Orbitron", sans-serif;
+            font-weight: bolder;
+        }
+        .uline{
+            border-bottom: 2px solid white;
+        }
+
+        #main-logo{
+            width:100px;
+        }
